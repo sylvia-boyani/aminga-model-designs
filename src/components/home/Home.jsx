@@ -278,8 +278,11 @@ function Home() {
         <p>Architectural models, thoughtfully crafted.</p>
 
         <a href="mailto:vincentonditi111@gmail.com">
-          vincentonditi111@gmail.com
+          vincentonditi111@gmail.com  
         </a>
+        <p>
+          Lavington Mall 6th floor. P.O Box -74801-00200. Nairobi, Kenya
+        </p>
 
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} AMINGA STUDIOS.</span>
