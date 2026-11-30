@@ -5,6 +5,8 @@ import Home from "./components/home/Home";
 import About from "./components/about/About";
 import Gallery from "./components/gallery/Gallery";
 import Craftsmanship from "./components/craftsmanship/Craftsmanship";
+import Process from "./components/process/Process";
+import Contact from "./components/contact/Contact";
 
 function App() {
   return (
@@ -18,6 +20,8 @@ function App() {
           <Route path="*" element={<Home />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/craftsmanship" element={<Craftsmanship />} />
+          <Route path="/process" element={<Process />} />
+          <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>
     </BrowserRouter>

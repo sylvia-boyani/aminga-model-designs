@@ -130,7 +130,7 @@ const Navbar = () => {
 
             {/* PROCESS */}
             <li>
-              <Link to="/#process" onClick={closeMenus}>
+              <Link to="/process" onClick={closeMenus}>
                 Our Process
               </Link>
             </li>
@@ -138,7 +138,7 @@ const Navbar = () => {
         </nav>
 
         {/* CONTACT BUTTON */}
-        <Link to="/#contact" className="header-contact" onClick={closeMenus}>
+        <Link to="/contact" className="header-contact" onClick={closeMenus}>
           Get in Touch <span>↗</span>
         </Link>
 

@@ -258,11 +258,13 @@ function Home() {
           </p>
 
           <a
-            href="mailto:vincentonditi111@gmail.com"
-            className="gold-button"
-          >
-            Start a Conversation <span aria-hidden="true">→</span>
-          </a>
+            href={`https://wa.me/254726958375?text=${encodeURIComponent(
+            "Hello Aminga Studios, I would like to start a conversation about a physical architectural scale model."
+            )}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="gold-button">Start a Conversation <span aria-hidden="true">→</span>
+           </a>
         </div>
       </section>
 
