@@ -114,7 +114,7 @@ const Navbar = () => {
                   </Link>
                 </li>
                 <li>
-                  <Link to="/#contact" onClick={closeMenus}>
+                  <Link to="/contact" onClick={closeMenus}>
                     Discuss a Model
                   </Link>
                 </li>
@@ -123,7 +123,7 @@ const Navbar = () => {
 
             {/* CRAFTSMANSHIP */}
             <li>
-              <Link to="/#craftsmanship" onClick={closeMenus}>
+              <Link to="/craftsmanship" onClick={closeMenus}>
                 Craftsmanship
               </Link>
             </li>
