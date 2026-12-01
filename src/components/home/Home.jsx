@@ -277,8 +277,8 @@ function Home() {
 
         <p>Architectural models, thoughtfully crafted.</p>
 
-        <a href="mailto:vincentonditi111@gmail.com">
-          vincentonditi111@gmail.com  
+        <a href="mailto:vamigat@gmail.com">
+          vamigat@gmail.com  
         </a>
         <p>
           Lavington Mall 6th floor. P.O Box -74801-00200. Nairobi, Kenya

@@ -118,8 +118,8 @@ ${formData.name}
           <div className="contact-detail">
             <span className="contact-detail-label">EMAIL US</span>
 
-            <a href="mailto:vincentonditi111@gmail.com">
-              vincentonditi111@gmail.com
+            <a href="mailto:vamigat@gmail.com">
+               vamigat@gmail.com
               <span>↗</span>
             </a>
           </div>
